@@ -1,5 +1,5 @@
 # E-Commerce Fulfilment & Delivery Performance Analytics
-
+![Power BI Dashboard](images/powerbi_dashboard.png)
 An end-to-end Data Analytics project focused on understanding e-commerce order fulfilment, delivery performance, seller reliability, product category performance, and customer satisfaction using Python, SQL, PostgreSQL, and Power BI.
 
 ## Project Overview
